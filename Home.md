@@ -6,3 +6,5 @@ https://colab.google/
 ## Parallel Programming Courses
 
 [Parallel Computer Architecture and Programming, Fall 2020](http://www.cs.cmu.edu/afs/cs/academic/class/15418-f20/www/index.html)
+
+[平行程式 @NTHU](https://ocw.nthu.edu.tw/ocw/index.php?page=course&cid=231)
