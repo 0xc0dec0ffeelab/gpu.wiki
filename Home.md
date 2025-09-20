@@ -1,0 +1,8 @@
+## GPU free tier
+
+https://colab.google/
+
+
+## Parallel Programming Courses
+
+[Parallel Computer Architecture and Programming, Fall 2020](http://www.cs.cmu.edu/afs/cs/academic/class/15418-f20/www/index.html)
