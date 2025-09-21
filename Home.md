@@ -2,6 +2,8 @@
 
 https://colab.google/
 
+[Learning CUDA on a Budget on Google Colab's Free Tier](https://leetarxiv.substack.com/p/learning-cuda-on-a-budget-on-google)
+
 
 ## Parallel Programming Courses
 
