@@ -15,3 +15,5 @@ https://colab.google/
 
 ## CUDA
 [LeetCUDA](https://github.com/xlite-dev/LeetCUDA)
+
+[CUDA_C_Programming_Guide](https://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf)
