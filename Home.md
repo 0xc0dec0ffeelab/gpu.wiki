@@ -1,3 +1,7 @@
+
+
+[awesome-gpu-engineering](https://github.com/goabiaryan/awesome-gpu-engineering)
+
 ## GPU free tier
 
 https://colab.google/
