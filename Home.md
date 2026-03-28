@@ -17,6 +17,8 @@ https://colab.google/
 
 [平行程式 @NTHU](https://ocw.nthu.edu.tw/ocw/index.php?page=course&cid=231)
 
+[Inside NVIDIA GPUs: Anatomy of high performance matmul kernels](https://www.aleksagordic.com/blog/matmul)
+
 ## CUDA
 [LeetCUDA](https://github.com/xlite-dev/LeetCUDA)
 
